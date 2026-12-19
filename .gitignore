@@ -1,0 +1,16 @@
+# Артефакты сборки
+*.exe
+*.pdb
+*.zip
+
+# Пользовательские данные (создаются программой)
+my_games.json
+
+# Служебные файлы
+.vs/
+bin/
+obj/
+*.user
+*.suo
+Thumbs.db
+desktop.ini

@@ -1,0 +1,242 @@
+[
+  {
+    "name": "ELDEN RING NIGHTREIGN",
+    "year": "2025",
+    "genre": "Экшен / RPG",
+    "min": {
+      "cpu": "Intel Core i5-8400", "cpuScore": 9400,
+      "gpu": "NVIDIA GTX 1060 3 ГБ", "gpuScore": 8100, "vram": 3,
+      "ram": 12, "disk": 80, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i7-8700", "cpuScore": 13000,
+      "gpu": "NVIDIA GTX 1070 8 ГБ", "gpuScore": 11000, "vram": 8,
+      "ram": 16, "disk": 80, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "Car Dealer Simulator",
+    "year": "2025",
+    "genre": "Симулятор",
+    "min": {
+      "cpu": "Intel Core i5-6600", "cpuScore": 6200,
+      "gpu": "NVIDIA GTX 1050 Ti", "gpuScore": 6300, "vram": 4,
+      "ram": 8, "disk": 25, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i7-8700", "cpuScore": 13000,
+      "gpu": "NVIDIA GTX 1660 Super", "gpuScore": 12500, "vram": 6,
+      "ram": 16, "disk": 25, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "Cyberpunk 2077",
+    "year": "2020",
+    "genre": "RPG",
+    "min": {
+      "cpu": "Intel Core i5-3570K", "cpuScore": 4800,
+      "gpu": "NVIDIA GTX 780 3 ГБ", "gpuScore": 6500, "vram": 3,
+      "ram": 8, "disk": 70, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i7-4790", "cpuScore": 6400,
+      "gpu": "NVIDIA GTX 1060 6 ГБ", "gpuScore": 9100, "vram": 6,
+      "ram": 12, "disk": 70, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "Grand Theft Auto V",
+    "year": "2015",
+    "genre": "Экшен",
+    "min": {
+      "cpu": "Intel Core i5-3470", "cpuScore": 4600,
+      "gpu": "NVIDIA GTX 660 2 ГБ", "gpuScore": 3000, "vram": 2,
+      "ram": 8, "disk": 105, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i5-9600K", "cpuScore": 12500,
+      "gpu": "NVIDIA GTX 1060 6 ГБ", "gpuScore": 9100, "vram": 6,
+      "ram": 8, "disk": 105, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "Red Dead Redemption 2",
+    "year": "2019",
+    "genre": "Экшен",
+    "min": {
+      "cpu": "Intel Core i5-2500K", "cpuScore": 4100,
+      "gpu": "NVIDIA GTX 770 2 ГБ", "gpuScore": 4700, "vram": 2,
+      "ram": 8, "disk": 150, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i7-4770K", "cpuScore": 6500,
+      "gpu": "NVIDIA GTX 1060 6 ГБ", "gpuScore": 9100, "vram": 6,
+      "ram": 12, "disk": 150, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "The Witcher 3: Wild Hunt",
+    "year": "2015",
+    "genre": "RPG",
+    "min": {
+      "cpu": "Intel Core i5-6600K", "cpuScore": 6300,
+      "gpu": "NVIDIA GTX 970", "gpuScore": 8000, "vram": 4,
+      "ram": 8, "disk": 50, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i7-7700K", "cpuScore": 8600,
+      "gpu": "NVIDIA GTX 1070", "gpuScore": 11000, "vram": 8,
+      "ram": 16, "disk": 50, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "Counter-Strike 2",
+    "year": "2023",
+    "genre": "Шутер",
+    "min": {
+      "cpu": "Intel Core i5-750", "cpuScore": 2100,
+      "gpu": "NVIDIA GTX 1060 3 ГБ", "gpuScore": 8100, "vram": 3,
+      "ram": 8, "disk": 85, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i5-10400F", "cpuScore": 12500,
+      "gpu": "NVIDIA RTX 2060", "gpuScore": 14000, "vram": 6,
+      "ram": 16, "disk": 85, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "Fortnite",
+    "year": "2017",
+    "genre": "Battle Royale",
+    "min": {
+      "cpu": "Intel Core i3-3225", "cpuScore": 2200,
+      "gpu": "Intel HD Graphics 4000", "gpuScore": 350, "vram": 1,
+      "ram": 8, "disk": 40, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i5-8400", "cpuScore": 9400,
+      "gpu": "NVIDIA GTX 1060 6 ГБ", "gpuScore": 9100, "vram": 6,
+      "ram": 16, "disk": 40, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "Minecraft (Java Edition)",
+    "year": "2011",
+    "genre": "Песочница",
+    "min": {
+      "cpu": "Intel Core i3-3210", "cpuScore": 2100,
+      "gpu": "Intel HD Graphics 4000", "gpuScore": 350, "vram": 1,
+      "ram": 4, "disk": 5, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i5-4690", "cpuScore": 5600,
+      "gpu": "NVIDIA GTX 1060 6 ГБ", "gpuScore": 9100, "vram": 6,
+      "ram": 8, "disk": 5, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "Baldur's Gate 3",
+    "year": "2023",
+    "genre": "RPG",
+    "min": {
+      "cpu": "Intel Core i5-4690", "cpuScore": 5600,
+      "gpu": "NVIDIA GTX 970", "gpuScore": 8000, "vram": 4,
+      "ram": 8, "disk": 150, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i7-8700K", "cpuScore": 13500,
+      "gpu": "NVIDIA RTX 2060", "gpuScore": 14000, "vram": 6,
+      "ram": 16, "disk": 150, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "Hogwarts Legacy",
+    "year": "2023",
+    "genre": "RPG",
+    "min": {
+      "cpu": "Intel Core i5-8400", "cpuScore": 9400,
+      "gpu": "NVIDIA GTX 960 4 ГБ", "gpuScore": 5500, "vram": 4,
+      "ram": 16, "disk": 85, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i7-8700", "cpuScore": 13000,
+      "gpu": "NVIDIA GTX 1080 Ti", "gpuScore": 18700, "vram": 11,
+      "ram": 16, "disk": 85, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "Diablo IV",
+    "year": "2023",
+    "genre": "RPG",
+    "min": {
+      "cpu": "Intel Core i5-2500K", "cpuScore": 4100,
+      "gpu": "NVIDIA GTX 660 2 ГБ", "gpuScore": 3000, "vram": 2,
+      "ram": 8, "disk": 90, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i7-8700K", "cpuScore": 13500,
+      "gpu": "NVIDIA RTX 2060", "gpuScore": 14000, "vram": 6,
+      "ram": 16, "disk": 90, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "EA SPORTS FC 25",
+    "year": "2024",
+    "genre": "Спорт",
+    "min": {
+      "cpu": "Intel Core i5-6600K", "cpuScore": 6300,
+      "gpu": "NVIDIA GTX 1050 Ti", "gpuScore": 6300, "vram": 4,
+      "ram": 8, "disk": 100, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i7-6700", "cpuScore": 7500,
+      "gpu": "NVIDIA GTX 1660", "gpuScore": 10900, "vram": 6,
+      "ram": 12, "disk": 100, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "Sons of the Forest",
+    "year": "2023",
+    "genre": "Выживание",
+    "min": {
+      "cpu": "Intel Core i5-8400", "cpuScore": 9400,
+      "gpu": "NVIDIA GTX 1060 3 ГБ", "gpuScore": 8100, "vram": 3,
+      "ram": 12, "disk": 20, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i7-8700K", "cpuScore": 13500,
+      "gpu": "NVIDIA GTX 1080", "gpuScore": 15000, "vram": 8,
+      "ram": 16, "disk": 20, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "year": "2024",
+    "genre": "Шутер",
+    "min": {
+      "cpu": "Intel Core i5-7600K", "cpuScore": 7100,
+      "gpu": "NVIDIA GTX 1060 6 ГБ", "gpuScore": 9100, "vram": 6,
+      "ram": 8, "disk": 150, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i7-9700K", "cpuScore": 14500,
+      "gpu": "NVIDIA RTX 2070", "gpuScore": 16100, "vram": 8,
+      "ram": 16, "disk": 150, "os": "Windows 10 64-bit"
+    }
+  },
+  {
+    "name": "Indiana Jones and the Great Circle",
+    "year": "2024",
+    "genre": "Приключение",
+    "min": {
+      "cpu": "Intel Core i7-10700K", "cpuScore": 17000,
+      "gpu": "NVIDIA RTX 2060 Super", "gpuScore": 15800, "vram": 8,
+      "ram": 16, "disk": 120, "os": "Windows 10 64-bit"
+    },
+    "rec": {
+      "cpu": "Intel Core i7-12700K", "cpuScore": 27000,
+      "gpu": "NVIDIA RTX 3080", "gpuScore": 24000, "vram": 10,
+      "ram": 32, "disk": 120, "os": "Windows 10 64-bit"
+    }
+  }
+]
